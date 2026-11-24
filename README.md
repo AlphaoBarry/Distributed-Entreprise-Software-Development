@@ -27,4 +27,21 @@ External Actors (Third-Party Services)
 -	Organic Certification Verification Service: An external registry queried by the marketplace to validate producer claims regarding organic status before publishing a product listing.
 
 
+to run :
 
+pip3 install pyzeebe
+
+python3 worker.py
+
+
+Sprint 3 issue: completed end-to-end execution of both operational processes in Camunda
+
+Step 2: Document the Service Specifications (For Task #40 Portfolio)
+To prove you have met the academic requirements of service and interface integration, include a Service Specification Table (modeled after Slide 10 of your lecture) in your project's README.md or technical report
+
+![alt text](image.png)
+
+Things to do:
+- use trowing exeption
+- complete readme
+- check what app can combine pushing and tasks being ticked off
