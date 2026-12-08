@@ -1,0 +1,8 @@
+# Sensitive credentials
+.env
+API.txt
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/

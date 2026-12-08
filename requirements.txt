@@ -1,0 +1,2 @@
+pyzeebe
+python-dotenv
