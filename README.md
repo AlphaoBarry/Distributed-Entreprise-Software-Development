@@ -46,7 +46,6 @@ The identified stakeholders included:
 |---|---|
 | Producers | Listing products and maintaining stock and seasonal availability. |
 | Customers | Accessing accurate product information and availability. |
-| Marketplace Administrators | Overseeing marketplace operations and resolving issues. |
 | Organic Certification Verification Service | Verifying organic certification claims. |
 | Marketplace System / Application | Validating product information and managing listings and inventory. |
 | Development / Technical Team | Developing, integrating and testing the marketplace functionality. |
