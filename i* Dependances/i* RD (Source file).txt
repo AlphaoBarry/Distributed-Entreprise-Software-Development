@@ -1,0 +1,714 @@
+{
+  "actors": [
+    {
+      "id": "actor-producer-01",
+      "text": "Producer",
+      "type": "istar.Actor",
+      "x": 20,
+      "y": 40,
+      "customProperties": {
+        "Description": "SME local food producer within 20 miles of Bristol"
+      },
+      "nodes": [
+        {
+          "id": "node-p-g1",
+          "text": "Sell Local Produce Online",
+          "type": "istar.Goal",
+          "x": 160,
+          "y": 60,
+          "customProperties": {}
+        },
+        {
+          "id": "node-p-q1",
+          "text": "Minimise Admin Overhead (<15h/wk)",
+          "type": "istar.Quality",
+          "x": 245,
+          "y": 254,
+          "customProperties": {}
+        },
+        {
+          "id": "node-p-t1",
+          "text": "Submit Product & Traceability Data",
+          "type": "istar.Task",
+          "x": 32,
+          "y": 198,
+          "customProperties": {}
+        },
+        {
+          "id": "node-p-t2",
+          "text": "Correct Invalid Details",
+          "type": "istar.Task",
+          "x": 180,
+          "y": 360,
+          "customProperties": {}
+        },
+        {
+          "id": "node-p-t3",
+          "text": "Update Quantity & Seasonality",
+          "type": "istar.Task",
+          "x": 311,
+          "y": 127,
+          "customProperties": {}
+        },
+        {
+          "id": "node-p-r1",
+          "text": "Harvest & Allergen Records",
+          "type": "istar.Resource",
+          "x": 39,
+          "y": 416,
+          "customProperties": {}
+        }
+      ]
+    },
+    {
+      "id": "actor-system-01",
+      "text": "Marketplace System / Application",
+      "type": "istar.Actor",
+      "x": 582,
+      "y": 24,
+      "customProperties": {
+        "Description": "Central enterprise platform and Camunda orchestrator"
+      },
+      "nodes": [
+        {
+          "id": "node-s-g1",
+          "text": "Maintain Compliant & Accurate Catalogue",
+          "type": "istar.Goal",
+          "x": 780,
+          "y": 34,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-q1",
+          "text": "Food Safety & Traceability",
+          "type": "istar.Quality",
+          "x": 622,
+          "y": 144,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-q2",
+          "text": "Fast Listing Turnaround",
+          "type": "istar.Quality",
+          "x": 803,
+          "y": 340,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-q3",
+          "text": "System Resilience & Fault Isolation",
+          "type": "istar.Quality",
+          "x": 968,
+          "y": 205,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-q4",
+          "text": "Reliable Third-Party Verifier SLA",
+          "type": "istar.Quality",
+          "x": 966,
+          "y": 103,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-t1",
+          "text": "Validate Mandatory Fields",
+          "type": "istar.Task",
+          "x": 622,
+          "y": 294,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-t2",
+          "text": "Verify Organic Certification",
+          "type": "istar.Task",
+          "x": 800,
+          "y": 249,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-t3",
+          "text": "Handle Verifier Outage / Error",
+          "type": "istar.Task",
+          "x": 970,
+          "y": 392,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-t4",
+          "text": "Publish Validated Product",
+          "type": "istar.Task",
+          "x": 921,
+          "y": 473,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-t5",
+          "text": "Automate Stock States (0 vs >0)",
+          "type": "istar.Task",
+          "x": 672,
+          "y": 424,
+          "customProperties": {}
+        },
+        {
+          "id": "node-s-r1",
+          "text": "Seasonal Inventory Ledger",
+          "type": "istar.Resource",
+          "x": 672,
+          "y": 534,
+          "customProperties": {}
+        }
+      ]
+    },
+    {
+      "id": "actor-verifier-01",
+      "text": "External Certification Service",
+      "type": "istar.Actor",
+      "x": 1271,
+      "y": 180,
+      "customProperties": {
+        "Description": "External or simulated organic certification verifier"
+      },
+      "nodes": [
+        {
+          "id": "node-v-g1",
+          "text": "Verify Organic Certification Claims",
+          "type": "istar.Goal",
+          "x": 1356,
+          "y": 201,
+          "customProperties": {}
+        },
+        {
+          "id": "node-v-t1",
+          "text": "Execute Live Registry Lookup",
+          "type": "istar.Task",
+          "x": 1291,
+          "y": 360,
+          "customProperties": {}
+        },
+        {
+          "id": "node-v-t2",
+          "text": "Execute Simulated Sandbox Check",
+          "type": "istar.Task",
+          "x": 1431,
+          "y": 360,
+          "customProperties": {}
+        }
+      ]
+    },
+    {
+      "id": "actor-customer-01",
+      "text": "Customer",
+      "type": "istar.Actor",
+      "x": 788,
+      "y": 697,
+      "customProperties": {
+        "Description": "End consumer browsing local produce within 20 miles"
+      },
+      "nodes": [
+        {
+          "id": "node-c-g1",
+          "text": "Source Local Produce Safely",
+          "type": "istar.Goal",
+          "x": 897,
+          "y": 785,
+          "customProperties": {}
+        },
+        {
+          "id": "node-c-q1",
+          "text": "Transparent Origin & Allergen Info",
+          "type": "istar.Quality",
+          "x": 1146,
+          "y": 808,
+          "customProperties": {}
+        }
+      ]
+    },
+    {
+      "id": "dbc3f6b3-47de-4e2c-b411-e540699a5309",
+      "text": "External Payment Gateway",
+      "type": "istar.Actor",
+      "x": 177,
+      "y": 659,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "c70c197b-0af4-494d-a058-b98acfd0674a",
+          "text": "Goal",
+          "type": "istar.Goal",
+          "x": 266,
+          "y": 659,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "d9020c23-8608-4d5a-aad0-9f33d1391b60",
+          "text": "Quality",
+          "type": "istar.Quality",
+          "x": 288,
+          "y": 752.5,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "44fe96e1-c01f-4acd-b646-78c1665e05b0",
+          "text": "Process payment",
+          "type": "istar.Task",
+          "x": 381,
+          "y": 906,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "3e18b50c-c2fd-49e8-9f7f-dfc6e603b8e6",
+          "text": "Take bank account details",
+          "type": "istar.Task",
+          "x": 177,
+          "y": 926,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "868e1389-f1db-49fb-a4da-244b1c2cc772",
+          "text": "Collect payment",
+          "type": "istar.Goal",
+          "x": 261,
+          "y": 811,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [
+    {
+      "id": "dep-r1",
+      "text": "Product & Traceability Details",
+      "type": "istar.Resource",
+      "x": 440,
+      "y": 141,
+      "customProperties": {},
+      "source": "node-s-t1",
+      "target": "node-p-t1"
+    },
+    {
+      "id": "dep-r2",
+      "text": "Validation Correction Prompt",
+      "type": "istar.Resource",
+      "x": 446,
+      "y": 300,
+      "customProperties": {},
+      "source": "node-p-t2",
+      "target": "node-s-t1"
+    },
+    {
+      "id": "dep-g1",
+      "text": "Automated Stock Availability",
+      "type": "istar.Goal",
+      "x": 425,
+      "y": 466,
+      "customProperties": {},
+      "source": "node-p-t3",
+      "target": "node-s-t5"
+    },
+    {
+      "id": "dep-r3",
+      "text": "Organic Verification Result",
+      "type": "istar.Resource",
+      "x": 1138,
+      "y": 300,
+      "customProperties": {},
+      "source": "node-s-t2",
+      "target": "node-v-g1"
+    },
+    {
+      "id": "dep-q1",
+      "text": "High API Availability",
+      "type": "istar.Quality",
+      "x": 1090,
+      "y": 220,
+      "customProperties": {},
+      "source": "node-s-q4",
+      "target": "actor-verifier-01"
+    },
+    {
+      "id": "dep-r4",
+      "text": "Verified In-Stock Catalogue",
+      "type": "istar.Resource",
+      "x": 907,
+      "y": 623,
+      "customProperties": {},
+      "source": "node-c-g1",
+      "target": "node-s-t4"
+    },
+    {
+      "id": "6707789b-4aab-450a-9662-91c98a853a8a",
+      "text": "Process payments",
+      "type": "istar.Goal",
+      "x": 575,
+      "y": 620,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "actor-customer-01",
+      "target": "dbc3f6b3-47de-4e2c-b411-e540699a5309"
+    },
+    {
+      "id": "4d5f025e-e85c-4dbb-acd9-4cf138ec2535",
+      "text": "Input Correct payment informations",
+      "type": "istar.Quality",
+      "x": 482,
+      "y": 730,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "dbc3f6b3-47de-4e2c-b411-e540699a5309",
+      "target": "actor-customer-01"
+    }
+  ],
+  "links": [
+    {
+      "id": "1976e3bb-43b5-44d7-84f2-eee8b7a50065",
+      "type": "istar.DependencyLink",
+      "source": "4d5f025e-e85c-4dbb-acd9-4cf138ec2535",
+      "target": "actor-customer-01"
+    },
+    {
+      "id": "33159594-e6c1-4f86-8cd8-422cf2a06b41",
+      "type": "istar.DependencyLink",
+      "source": "dbc3f6b3-47de-4e2c-b411-e540699a5309",
+      "target": "4d5f025e-e85c-4dbb-acd9-4cf138ec2535"
+    },
+    {
+      "id": "5ec883ba-adb3-49b8-a7b2-514772c63d33",
+      "type": "istar.DependencyLink",
+      "source": "6707789b-4aab-450a-9662-91c98a853a8a",
+      "target": "dbc3f6b3-47de-4e2c-b411-e540699a5309"
+    },
+    {
+      "id": "74d4c719-1481-4610-be55-254063ebee20",
+      "type": "istar.DependencyLink",
+      "source": "actor-customer-01",
+      "target": "6707789b-4aab-450a-9662-91c98a853a8a"
+    },
+    {
+      "id": "8869b307-6ba7-441e-bcf0-26919a1c5071",
+      "type": "istar.DependencyLink",
+      "source": "dep-r4",
+      "target": "node-s-t4"
+    },
+    {
+      "id": "c8235178-6a3c-4581-b527-ed6c5e4b01b1",
+      "type": "istar.DependencyLink",
+      "source": "node-c-g1",
+      "target": "dep-r4"
+    },
+    {
+      "id": "13918560-afb5-4a2b-bb5b-4e317095d97a",
+      "type": "istar.DependencyLink",
+      "source": "dep-q1",
+      "target": "actor-verifier-01"
+    },
+    {
+      "id": "1878fca3-723d-4af5-bddd-544e784c745b",
+      "type": "istar.DependencyLink",
+      "source": "node-s-q4",
+      "target": "dep-q1"
+    },
+    {
+      "id": "eb99cffd-3e1d-476e-8740-4989621f7708",
+      "type": "istar.DependencyLink",
+      "source": "dep-r3",
+      "target": "node-v-g1"
+    },
+    {
+      "id": "b634e8b0-43e3-4aca-ab45-b0e25662f1f5",
+      "type": "istar.DependencyLink",
+      "source": "node-s-t2",
+      "target": "dep-r3"
+    },
+    {
+      "id": "8acf89cf-e3ae-48ee-9d80-47d7ea98f625",
+      "type": "istar.DependencyLink",
+      "source": "dep-g1",
+      "target": "node-s-t5"
+    },
+    {
+      "id": "9da33e93-cbd5-4101-9115-674d4f1a5dc7",
+      "type": "istar.DependencyLink",
+      "source": "node-p-t3",
+      "target": "dep-g1"
+    },
+    {
+      "id": "869e870a-f6ef-4a41-83c9-274906002af2",
+      "type": "istar.DependencyLink",
+      "source": "dep-r2",
+      "target": "node-s-t1"
+    },
+    {
+      "id": "cd165420-5bf1-434d-a17d-070de6527105",
+      "type": "istar.DependencyLink",
+      "source": "node-p-t2",
+      "target": "dep-r2"
+    },
+    {
+      "id": "3192b19a-247a-4fad-a077-0ae6ba3828fa",
+      "type": "istar.DependencyLink",
+      "source": "dep-r1",
+      "target": "node-p-t1"
+    },
+    {
+      "id": "cf033a99-2055-4e6f-9bf5-fe024bb52281",
+      "type": "istar.DependencyLink",
+      "source": "node-s-t1",
+      "target": "dep-r1"
+    },
+    {
+      "id": "e454a20b-85ad-4a12-920f-6961dc402c2b",
+      "type": "istar.AndRefinementLink",
+      "source": "node-p-t1",
+      "target": "node-p-g1"
+    },
+    {
+      "id": "f31e143d-b033-43ca-ba1b-5d4170ed670d",
+      "type": "istar.AndRefinementLink",
+      "source": "node-p-t2",
+      "target": "node-p-g1"
+    },
+    {
+      "id": "864d2f4d-be8f-4270-9ac5-82f77dda2651",
+      "type": "istar.AndRefinementLink",
+      "source": "node-p-t3",
+      "target": "node-p-g1"
+    },
+    {
+      "id": "28dd2433-3635-4eef-8466-63c92a32df1d",
+      "type": "istar.ContributionLink",
+      "source": "node-p-t1",
+      "target": "node-p-q1",
+      "label": "hurt"
+    },
+    {
+      "id": "06af9f8b-215d-4f0c-a14f-b547b630c7cd",
+      "type": "istar.ContributionLink",
+      "source": "node-p-t3",
+      "target": "node-p-q1",
+      "label": "help"
+    },
+    {
+      "id": "9874e150-96f2-4934-a61f-213f5a35f842",
+      "type": "istar.NeededByLink",
+      "source": "node-p-r1",
+      "target": "node-p-t1"
+    },
+    {
+      "id": "2c789784-ac79-42a3-a800-49b9505c91d5",
+      "type": "istar.AndRefinementLink",
+      "source": "node-s-t1",
+      "target": "node-s-g1"
+    },
+    {
+      "id": "74915cb0-c4b1-4f9d-87b4-f492fdc64d70",
+      "type": "istar.AndRefinementLink",
+      "source": "node-s-t2",
+      "target": "node-s-g1"
+    },
+    {
+      "id": "e471e6f7-845d-47a9-bcf3-2989a472ddc8",
+      "type": "istar.AndRefinementLink",
+      "source": "node-s-t3",
+      "target": "node-s-g1"
+    },
+    {
+      "id": "9635d8c5-8edd-4060-9728-61b1b4ff27ab",
+      "type": "istar.AndRefinementLink",
+      "source": "node-s-t4",
+      "target": "node-s-g1"
+    },
+    {
+      "id": "aa49a9c9-5270-4ebc-9f3c-0e1e90bc1daf",
+      "type": "istar.AndRefinementLink",
+      "source": "node-s-t5",
+      "target": "node-s-g1"
+    },
+    {
+      "id": "a8e8910d-8efe-4c57-867f-7ad0edc8019d",
+      "type": "istar.ContributionLink",
+      "source": "node-s-t1",
+      "target": "node-s-q1",
+      "label": "help"
+    },
+    {
+      "id": "85e5dd22-5825-4976-8ae4-0ab196113de6",
+      "type": "istar.ContributionLink",
+      "source": "node-s-t2",
+      "target": "node-s-q1",
+      "label": "make"
+    },
+    {
+      "id": "b5a7ae19-f6dd-42c4-b29c-02427f033743",
+      "type": "istar.ContributionLink",
+      "source": "node-s-t2",
+      "target": "node-s-q2",
+      "label": "hurt"
+    },
+    {
+      "id": "b4eecf3b-daa8-4f44-b06e-07e49d34bb8e",
+      "type": "istar.ContributionLink",
+      "source": "node-s-t3",
+      "target": "node-s-q3",
+      "label": "make"
+    },
+    {
+      "id": "13093843-7cea-468e-a434-b4e5065bbaca",
+      "type": "istar.NeededByLink",
+      "source": "node-s-r1",
+      "target": "node-s-t5"
+    },
+    {
+      "id": "3ec94ed7-b2ea-43c1-b4b0-87ff47f235f8",
+      "type": "istar.OrRefinementLink",
+      "source": "node-v-t1",
+      "target": "node-v-g1"
+    },
+    {
+      "id": "03edf446-8e8d-4c83-83dc-7c0048c091b5",
+      "type": "istar.OrRefinementLink",
+      "source": "node-v-t2",
+      "target": "node-v-g1"
+    },
+    {
+      "id": "e3d5362c-e575-48f7-91bc-4293528cd5c0",
+      "type": "istar.QualificationLink",
+      "source": "node-c-q1",
+      "target": "node-c-g1"
+    },
+    {
+      "id": "9ec554c7-05fa-4c20-892e-8a632fc5ce9a",
+      "type": "istar.OrRefinementLink",
+      "source": "3e18b50c-c2fd-49e8-9f7f-dfc6e603b8e6",
+      "target": "868e1389-f1db-49fb-a4da-244b1c2cc772"
+    },
+    {
+      "id": "f33e63c4-ce8b-48d3-91a1-0974d87f38e4",
+      "type": "istar.OrRefinementLink",
+      "source": "44fe96e1-c01f-4acd-b646-78c1665e05b0",
+      "target": "868e1389-f1db-49fb-a4da-244b1c2cc772"
+    }
+  ],
+  "display": {
+    "node-p-q1": {
+      "width": 99.99107360839844,
+      "height": 68.11642456054688
+    },
+    "node-p-t1": {
+      "width": 104.4609375,
+      "height": 63.109375
+    },
+    "node-p-r1": {
+      "width": 96.4609375,
+      "height": 52.109375
+    },
+    "node-s-g1": {
+      "width": 109.4609375,
+      "height": 62.109375
+    },
+    "node-v-g1": {
+      "width": 114.9609375,
+      "height": 63.109375
+    },
+    "node-v-t1": {
+      "width": 103.9609375,
+      "height": 51.109375
+    },
+    "node-v-t2": {
+      "width": 114.9609375,
+      "height": 61.109375
+    },
+    "dep-r1": {
+      "width": 91.9609375,
+      "height": 47.109375
+    },
+    "dep-r2": {
+      "width": 111.4609375,
+      "height": 43.109375
+    },
+    "dep-r3": {
+      "width": 103.9609375,
+      "height": 66.109375
+    },
+    "5ec883ba-adb3-49b8-a7b2-514772c63d33": {
+      "vertices": [
+        {
+          "x": 575,
+          "y": 643
+        },
+        {
+          "x": 486,
+          "y": 640
+        }
+      ]
+    },
+    "e454a20b-85ad-4a12-920f-6961dc402c2b": {
+      "vertices": [
+        {
+          "x": 167,
+          "y": 125
+        }
+      ]
+    },
+    "f31e143d-b033-43ca-ba1b-5d4170ed670d": {
+      "vertices": [
+        {
+          "x": 213,
+          "y": 160
+        }
+      ]
+    },
+    "06af9f8b-215d-4f0c-a14f-b547b630c7cd": {
+      "vertices": [
+        {
+          "x": 334,
+          "y": 209
+        },
+        {
+          "x": 322,
+          "y": 235
+        }
+      ]
+    },
+    "9874e150-96f2-4934-a61f-213f5a35f842": {
+      "vertices": [
+        {
+          "x": 89,
+          "y": 383
+        }
+      ]
+    },
+    "9635d8c5-8edd-4060-9728-61b1b4ff27ab": {
+      "vertices": [
+        {
+          "x": 863,
+          "y": 149
+        }
+      ]
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Fri, 13 Nov 2026 15:52:46 GMT",
+  "diagram": {
+    "width": 1650,
+    "height": 1012,
+    "name": "BRFN Use Case 1 - Master iStar 2.0 Model",
+    "customProperties": {}
+  }
+}
