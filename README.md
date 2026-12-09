@@ -199,9 +199,9 @@ The worker validates submitted inventory information, including:
 - Correct date format.
 - Valid seasonal date range.
 
-Invalid submissions follow the appropriate correction or rejection route in the BPMN workflow.
+The Marketplace System automatically validates the submitted inventory information through a Python service task. If the submitted information fails validation, the system follows the appropriate correction or rejection route within the BPMN workflow.
 
-An exception handler is also implemented for inventory saving failures. When a save operation fails, the workflow follows its escalation route to notify the Marketplace Administrator through the automated escalation task.
+An exception handler is also implemented for inventory saving failures. If the saving operation fails, the system triggers the escalation route, which executes an automated service task to record and report the issue for administrator attention.
 
 ## Testing
 
