@@ -1,6 +1,6 @@
 # Camunda 8 Marketplace Product Listing Worker
 
-A Python `pyzeebe` worker that connects to **Camunda 8 SaaS** over gRPC to execute the backend service tasks and asynchronous message correlation for the **Marketplace Product Listing & Organic Verification** BPMN process.
+A Python `pyzeebe` worker that connects to **Camunda 8 SaaS** over gRPC(Remote Procedure Calls) to execute the backend service tasks and asynchronous message correlation for the **Marketplace Product Listing & Organic Verification** BPMN process.
 
 
 ### pyzeebe is an open-source, asynchronous Python client library for Zeebe—the workflow engine at the core of Camunda 8. It allows Python applications to connect to a Camunda 8 cluster over gRPC (using asyncio) to execute workflow tasks and send events back to the engine.
