@@ -1,0 +1,316 @@
+{
+  "actors": [
+    {
+      "id": "72029a67-ec7c-437c-9c80-3d65b9fba6d7",
+      "text": "Customer",
+      "type": "istar.Actor",
+      "x": 411,
+      "y": 337,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "23f1c2dc-68b0-43e0-aa64-979a094eca3a",
+          "text": "Verified In-Stock catalogue",
+          "type": "istar.Resource",
+          "x": 490,
+          "y": 394,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1e9d10e-f525-42e2-b52d-7bcd2e1a955f",
+      "text": "External Verification Service",
+      "type": "istar.Actor",
+      "x": 783,
+      "y": 31,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": []
+    },
+    {
+      "id": "8b2d8549-b414-46b4-bffc-be9d6200e543",
+      "text": "Marketplace System",
+      "type": "istar.Actor",
+      "x": 426,
+      "y": 99,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "459afb74-3a87-48ed-9d64-72d04cec6f4f",
+          "text": "Product and Traceability details",
+          "type": "istar.Resource",
+          "x": 492,
+          "y": 145,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "6414cdae-40b5-42db-b20d-1f72a7bbbbe4",
+          "text": "Organic Verification Result",
+          "type": "istar.Resource",
+          "x": 521,
+          "y": 247,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "21b5907c-b9c2-4acb-ba2c-a9a440c8706e",
+          "text": "High API availability",
+          "type": "istar.Quality",
+          "x": 435,
+          "y": 220,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "f87ea040-d997-401d-ad57-28dcd1f3a460",
+      "text": "Producer",
+      "type": "istar.Actor",
+      "x": 40,
+      "y": 177,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "39b0cc91-c3cc-415f-a559-a4232736a717",
+          "text": "Validation correction prompt",
+          "type": "istar.Resource",
+          "x": 124,
+          "y": 211,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "4741b080-32c5-4613-a804-abdc6750640d",
+          "text": "Automated stock availability",
+          "type": "istar.Goal",
+          "x": 123,
+          "y": 268,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [
+    {
+      "id": "a29cab74-9fc6-4e58-87c6-4ecf2f018239",
+      "text": "Product and Traceability details",
+      "type": "istar.Resource",
+      "x": 249,
+      "y": 3,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "459afb74-3a87-48ed-9d64-72d04cec6f4f",
+      "target": "f87ea040-d997-401d-ad57-28dcd1f3a460"
+    },
+    {
+      "id": "f60f035e-c838-4b5e-af0e-2755e47ce990",
+      "text": "Validation correction prompt",
+      "type": "istar.Resource",
+      "x": 244,
+      "y": 102,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "39b0cc91-c3cc-415f-a559-a4232736a717",
+      "target": "8b2d8549-b414-46b4-bffc-be9d6200e543"
+    },
+    {
+      "id": "0cc03254-1b89-46d1-96a4-2c309feaa1a2",
+      "text": "Automated stock availability",
+      "type": "istar.Goal",
+      "x": 297,
+      "y": 232,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "4741b080-32c5-4613-a804-abdc6750640d",
+      "target": "8b2d8549-b414-46b4-bffc-be9d6200e543"
+    },
+    {
+      "id": "0204e167-c2bd-43bc-8248-c358b2e86262",
+      "text": "Organic Verification Result",
+      "type": "istar.Resource",
+      "x": 728,
+      "y": 199,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "6414cdae-40b5-42db-b20d-1f72a7bbbbe4",
+      "target": "a1e9d10e-f525-42e2-b52d-7bcd2e1a955f"
+    },
+    {
+      "id": "c9da5f6a-7db4-49ac-b933-7fd1e691c61d",
+      "text": "High API availability",
+      "type": "istar.Quality",
+      "x": 620,
+      "y": 13,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "21b5907c-b9c2-4acb-ba2c-a9a440c8706e",
+      "target": "a1e9d10e-f525-42e2-b52d-7bcd2e1a955f"
+    },
+    {
+      "id": "426852a5-6f94-42af-9298-525d15df7757",
+      "text": "Verified In-stock catalogue",
+      "type": "istar.Resource",
+      "x": 268,
+      "y": 415,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "23f1c2dc-68b0-43e0-aa64-979a094eca3a",
+      "target": "8b2d8549-b414-46b4-bffc-be9d6200e543"
+    }
+  ],
+  "links": [
+    {
+      "id": "900937d3-9556-4042-bdc4-f6558bb6083f",
+      "type": "istar.DependencyLink",
+      "source": "426852a5-6f94-42af-9298-525d15df7757",
+      "target": "8b2d8549-b414-46b4-bffc-be9d6200e543"
+    },
+    {
+      "id": "3647ac73-7d5c-4986-b260-58695a6552e3",
+      "type": "istar.DependencyLink",
+      "source": "23f1c2dc-68b0-43e0-aa64-979a094eca3a",
+      "target": "426852a5-6f94-42af-9298-525d15df7757"
+    },
+    {
+      "id": "6d651799-e7fc-4dd8-9ea9-0a4e41878d10",
+      "type": "istar.DependencyLink",
+      "source": "c9da5f6a-7db4-49ac-b933-7fd1e691c61d",
+      "target": "a1e9d10e-f525-42e2-b52d-7bcd2e1a955f"
+    },
+    {
+      "id": "b899b0dd-1288-4361-849d-c4b91d82a3f2",
+      "type": "istar.DependencyLink",
+      "source": "21b5907c-b9c2-4acb-ba2c-a9a440c8706e",
+      "target": "c9da5f6a-7db4-49ac-b933-7fd1e691c61d"
+    },
+    {
+      "id": "dd30f6b5-73b7-471a-9fb6-3d1baab457ce",
+      "type": "istar.DependencyLink",
+      "source": "0204e167-c2bd-43bc-8248-c358b2e86262",
+      "target": "a1e9d10e-f525-42e2-b52d-7bcd2e1a955f"
+    },
+    {
+      "id": "05d805d9-5585-4210-9e81-50ef1910a65d",
+      "type": "istar.DependencyLink",
+      "source": "6414cdae-40b5-42db-b20d-1f72a7bbbbe4",
+      "target": "0204e167-c2bd-43bc-8248-c358b2e86262"
+    },
+    {
+      "id": "33a70690-81e1-40b1-b2e3-7ed263cdd48b",
+      "type": "istar.DependencyLink",
+      "source": "0cc03254-1b89-46d1-96a4-2c309feaa1a2",
+      "target": "8b2d8549-b414-46b4-bffc-be9d6200e543"
+    },
+    {
+      "id": "d3e86c17-ac59-41d8-bdbb-32c420d382be",
+      "type": "istar.DependencyLink",
+      "source": "4741b080-32c5-4613-a804-abdc6750640d",
+      "target": "0cc03254-1b89-46d1-96a4-2c309feaa1a2"
+    },
+    {
+      "id": "022e6b44-a7c2-4334-912f-9e9814e40dfd",
+      "type": "istar.DependencyLink",
+      "source": "f60f035e-c838-4b5e-af0e-2755e47ce990",
+      "target": "8b2d8549-b414-46b4-bffc-be9d6200e543"
+    },
+    {
+      "id": "5a0988a2-1211-4e29-a780-baa99dd74069",
+      "type": "istar.DependencyLink",
+      "source": "39b0cc91-c3cc-415f-a559-a4232736a717",
+      "target": "f60f035e-c838-4b5e-af0e-2755e47ce990"
+    },
+    {
+      "id": "54cb06a2-9ea4-41e6-933b-8bb4ee899b09",
+      "type": "istar.DependencyLink",
+      "source": "a29cab74-9fc6-4e58-87c6-4ecf2f018239",
+      "target": "f87ea040-d997-401d-ad57-28dcd1f3a460"
+    },
+    {
+      "id": "e5d20caf-1af8-4db1-90b8-51a3d6ff2e82",
+      "type": "istar.DependencyLink",
+      "source": "459afb74-3a87-48ed-9d64-72d04cec6f4f",
+      "target": "a29cab74-9fc6-4e58-87c6-4ecf2f018239"
+    }
+  ],
+  "display": {
+    "21b5907c-b9c2-4acb-ba2c-a9a440c8706e": {
+      "width": 77.42959594726562,
+      "height": 60.9854736328125
+    },
+    "4741b080-32c5-4613-a804-abdc6750640d": {
+      "width": 99.40625,
+      "height": 50.979156494140625
+    },
+    "b899b0dd-1288-4361-849d-c4b91d82a3f2": {
+      "vertices": [
+        {
+          "x": 600,
+          "y": 156
+        }
+      ]
+    },
+    "e5d20caf-1af8-4db1-90b8-51a3d6ff2e82": {
+      "vertices": [
+        {
+          "x": 512,
+          "y": 50
+        },
+        {
+          "x": 422,
+          "y": 40
+        },
+        {
+          "x": 382,
+          "y": 76
+        }
+      ]
+    },
+    "72029a67-ec7c-437c-9c80-3d65b9fba6d7": {
+      "collapsed": true
+    },
+    "a1e9d10e-f525-42e2-b52d-7bcd2e1a955f": {
+      "collapsed": true
+    },
+    "8b2d8549-b414-46b4-bffc-be9d6200e543": {
+      "collapsed": true
+    },
+    "f87ea040-d997-401d-ad57-28dcd1f3a460": {
+      "collapsed": true
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Tue, 17 Nov 2026 13:46:53 GMT",
+  "diagram": {
+    "width": 1650,
+    "height": 923,
+    "customProperties": {
+      "Description": ""
+    }
+  }
+}
